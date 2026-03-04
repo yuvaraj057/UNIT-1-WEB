@@ -1,0 +1,157 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title> first page </title>
+    <link rel="icon" href="group.png"
+</head>
+<body>
+    <h1>Ipl & indian Team</h1>
+    <p>1️⃣ 
+        <br>
+        Royal Challengers Bangalore (RCB)
+
+Known for star players and loyal fans
+<br>
+<b>Famous players:<br>
+<ul>
+<li>Virat Kohli</li>          
+<li>AB de Villiers</li>
+<li>Chris Gayle</li><br>
+</b>
+</ul>
+Aggressive batting style
+Team color:<b>Red</b>
+</p>
+    <b>2️⃣ Mumbai Indians (MI)</b><p>
+
+One of the most successful IPL teams
+
+Strong in big-match pressure</p>
+</p>
+<br>
+<ul>
+<li>Rohit Sharma</li>
+<li>Hardik Pandya</li>
+<li>Tim David</li>
+</ul>
+Team color: <b>Blue</b>
+    </p>
+    <br>
+    <b>3️⃣ Chennai Super Kings (CSK)</b><p>
+        Known for consistency and experience
+        Strong fan base and calm gameplay<br>
+         <b>Famous players:</b>
+       <ul>
+<li>Dhoni</li>
+<li>Jadeja</li>
+<li>suresh raina</li>
+</ul>
+
+Team color: <b>Yellow</b>
+    </p>
+    <br>
+    4️⃣ Kolkata Knight Riders (KKR)<p>
+        Famous for all-round performance
+        Strong bowling attack and dynamic batting<br>
+         <b>Famous players:</b>
+       <ul>
+<li>Andre Russell</li>
+<li>ringu singh</li>
+<li>Varun Chakravarthy</li>
+       </ul>
+       <p>Team color: <b>Purple & Gold</b></p>
+       <br>
+       <p><b>5️⃣Sunrisers Hyderabad (SRH)</b>
+
+Known for strong bowling attack
+
+Good at defending low scores
+<br>
+<b>Famous players:</b>
+       <ul>
+<li>David Warner</li>
+<li>Bhuvneshwar Kumar</li>
+<li>abishek Sharma</li>
+       </ul><br>
+       Team color: <b>Orange & Black</b></p>
+<br>
+<p><b>6️⃣Delhi Capitals (DC)</b>
+Strong young team with potential
+<br>
+<b>Famous players:</b>
+       <ul>
+<li>Rishabh Pant</li>
+<li>Axar Patel</li>
+<li>kl Rahul</li>
+       </ul><br>
+       Team color: <b>Blue & Red</b></p>
+       <br>
+       <p><b>7️⃣Punjab Kings (PBKS)</b>
+       Known for explosive batting line-up
+       <br>
+       <b>Famous players:</b>
+       <ul><li>Shikhar Dhawan</li>
+        <li>Shreyas Iyer</li>
+        <li>Arshdeep Singh</li></ul>
+        Team color: <b>Red & Blue</b></p>
+        <br>
+        <p><b>8️⃣Rajasthan Royals (RR)</b>
+         Known for nurturing young talent
+            <br>
+            <b>Famous players:</b>
+         <ul>
+       <li>Sanju Samson</li>
+       <li>Yashasvi Jaiswal</li>
+       <li>Ravichandran Ashwin</li>
+         </ul><br>
+         Team color: <b>Pink & Blue</b></p>
+         <br>
+         <p><b>9️⃣Lucknow Super Giants (LSG)</b>
+          New team with strong performances
+          <br>
+          <b>Famous players:</b>
+       <ul>
+         <li>K.L. Rahul</li>
+            <li>Quinton de Kock</li>
+            <li>Ravi Bishnoi</li>
+         </ul><br>
+            Team color: <b>Blue & Silver</b></p>
+            <br>
+            <p><b>🔟Gujarat Titans (GT)</b>
+             Champions of IPL 2022
+             <br>
+             <b>Famous players:</b>
+         <ul>
+              <li>Hardik Pandya</li>
+                <li>Shubman Gill</li>
+                <li>Rashid Khan</li>
+            </ul><br>
+             Team color: <b>Blue & Yellow</b></p>
+             <br>
+             <p><b>indian team</b><br>
+The Indian Cricket Team is one of the most successful teams in international cricket. Known for its passionate fan base and rich cricketing history, India has produced some of the greatest cricketers in the world.
+<br>
+<b>Famous players:</b>
+<ul>
+<li>Virat Kohli</li>
+<li>Rohit Sharma</li>
+<li>Jasprit Bumrah</li>
+</ul>
+Team color: <b>Blue</b><br>
+            </p>
+    <h>Choose team</h>
+     <select>
+    <option>SELECT</option>
+        <option>Royal Challengers Bengaluru</option>
+        <option>Mumbai Indians</option>
+         <option>Chennai Super Kings</option>
+            <option>Kolkata Knight Riders</option>
+                <option>Sunrisers Hyderabad</option>
+                <option>Delhi Capitals</option>
+                <option>Punjab Kings</option>
+                    <option>Rajasthan Royals</option>
+                     <option>Lucknow Super Giants</option>
+                      <option>Gujarat Titans</option>
+                        <option>Indian Team</option>
+                   <br>
+    </select><br>
